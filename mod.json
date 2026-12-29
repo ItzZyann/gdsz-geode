@@ -1,0 +1,18 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "itzzyann.geometry-dash-subzero",
+	"name": "Geometry Dash: SubZero",
+	"version": "v1.0.0-alpha.1",
+	"developer": "ItzZyann",
+	"description": "A geode version of Geometry Dash SubZero",
+	"early-load": true,
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
