@@ -8,10 +8,16 @@
 	},
 	"id": "itzzyann.geometry-dash-subzero",
 	"name": "Geometry Dash: SubZero",
-	"version": "v1.0.0-alpha.1",
+	"version": "v1.0.0",
 	"developer": "ItzZyann",
 	"description": "A geode version of Geometry Dash SubZero",
 	"early-load": true,
+	"resources": {
+		"files": [
+			"resources/levels/*.txt",
+			"resources/tracks/*.mp3"
+		]
+	},
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}

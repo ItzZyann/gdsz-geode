@@ -8,6 +8,10 @@ class $modify(LoadingLayer) {
         if (!LoadingLayer::init(pFromRefresh))
             return false;
         
+        // load resources hehe
+        auto path = Mod::get()->getResourcesDir().string();
+        CCFileUtils::get()->addSearchPath(path.c_str());
+        
         auto dir = CCDirector::get();
         auto winSize = dir->getWinSize();
         
