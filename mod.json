@@ -18,7 +18,28 @@
 			"resources/tracks/*.mp3"
 		]
 	},
+	"tags": ["gameplay", "offline"],
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
+	},
+	"incompatibilities": {
+		"itzzyann.geometrydashbreeze": ">=1.0.0",
+		"itzzyann.geometry-dash-meltdown": ">=1.0.0",
+		"capeling.geometry-dash-lunar": ">=1.0.0",
+		"chumiiu.geometry_dash_time_reborn": ">=1.0.0",
+		"teamtcm.geometry_dash_odyssey": ">=1.0.0",
+		"itzkiba.better_progression": ">=1.0.0",
+		"gdutilsdevs.gdutils": ">=1.0.0",
+		"dankmeme.globed2": ">=1.0.0",
+		"bitz.hard_mode": ">=1.0.0",
+		"ninxout.redash": ">=1.0.0",
+		"geode.devtools": ">=1.0.0",
+		"alphalaneous.alphas_geode_utils": {
+			"version": ">=1.0.0",
+			"platforms": [
+				"android",
+				"ios"
+			]
+		}
 	}
 }
