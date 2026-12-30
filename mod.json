@@ -8,7 +8,7 @@
 	},
 	"id": "itzzyann.geometry-dash-subzero",
 	"name": "Geometry Dash: SubZero",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "ItzZyann",
 	"description": "A geode version of Geometry Dash SubZero",
 	"early-load": true,

@@ -27,6 +27,23 @@ class $modify(MenuLayer) {
         subZeroLogo->setPosition(logoSpr->getPosition() + CCPoint(120.0f, -44.0f));
         addChild(subZeroLogo, 100);
         
+        // alert warning
+        // from my breeze
+        auto GM = GameManager::get();
+        auto alert = FLAlertLayer::create(
+            "SAVE INFO",
+            "This <cy>mod</c> uses a different save file,"
+            " all save data <cl>will be restored</c>"
+            " when you turn off the mod.",
+            "OK"
+        );
+    
+        if (!GM->getGameVariable("2001")) {
+            addChild(alert, 9999);
+        
+            GM->setGameVariable("2001", true);
+        }
+    
         return true;
     }
     
