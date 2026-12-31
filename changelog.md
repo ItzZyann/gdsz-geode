@@ -1,9 +1,8 @@
-## v1.0.1
-- Seperated Save File
-- Bug fixes? and tweaks (ye)
+## v1.0.2
+- Added LICENSE
+- Some changes for mod
+- Bug fixes and tweaks
+- Thanks undefined :>
 
-## v1.0.0
-- Initial Release
-
-## v1.0.0-alpha.1
-- Achievements and UI implementations
+## v1.0.0-alpha.1 to v1.0.1
+- Some bug fixes and changes for mod

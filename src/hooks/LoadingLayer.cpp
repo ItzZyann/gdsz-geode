@@ -29,6 +29,7 @@ class $modify(LoadingLayer) {
         auto GM = GameManager::get();
         GM->loadBackground(21);
         GM->loadGround(15);
+        GM->setUGV("30", true);
         GM->m_clickedEditor = true;
         
         // subzero logo

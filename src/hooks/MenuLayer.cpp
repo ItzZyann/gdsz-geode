@@ -34,12 +34,14 @@ class $modify(MenuLayer) {
             "SAVE INFO",
             "This <cy>mod</c> uses a different save file,"
             " all save data <cl>will be restored</c>"
-            " when you turn off the mod.",
+            " when you turn off the mod. (The save will be named with -Subzero on it.)",
             "OK"
         );
     
         if (!GM->getGameVariable("2001")) {
-            addChild(alert, 9999);
+            alert->m_scene = this;
+            alert->m_noElasticity = true;
+            alert->show();
         
             GM->setGameVariable("2001", true);
         }
